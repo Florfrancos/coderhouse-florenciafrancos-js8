@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Tienda de remeras</title>
+    </head>
+    <body>
+        <section class = "inicioWeb">
+        <h1>Tienda de remeras</h1>
+        <section id="carrito" class="carritoDeCompras"></section>
+    </section>
+
+<div id="mensajes"></div>
+        <section class="resultados">
+    <section class = "agregarProducto">
+    <form id="formulario">
+        <h2>Agregar una remera</h2>
+
+        <div class="campo">
+            <label for="color">Color</label>
+            <input type="text" id="color" placeholder="Ej: Amarilla">
+        </div>
+
+        <div class="campo">
+            <label for="stock">Stock</label>
+            <input type="number" id="stock" placeholder="Ej: 5" min="1">
+        </div>
+
+        <div class="campo">
+            <label for="precio">Precio</label>
+            <input type="number" id="precio" placeholder="Ej: 6000" min="1">
+        </div>
+
+        <button type="button" id="btn-agregar">Agregar remera</button>
+    </form>
+    </section>
+        <div class="buscadorSeccion">
+        <label for="buscador"><h3>Buscar remeras</h3></label>
+        <input type="text" id="buscador" class="buscador" placeholder="Buscar por color...">
+    </div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
